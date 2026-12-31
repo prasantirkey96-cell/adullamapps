@@ -154,3 +154,6 @@ for pid, (pname, secs) in PRIV.items():
 <p style="margin-top:28px"><a href="../apps/{pid}.html">← Back to {pname}</a></p></section></main>"""
     p += foot("../")
     open(f"{OUT}/privacy/{pid}.html", "w").write(p)
+
+# Cloud apps keep their own full privacy page (same text as in the app's web version)
+open(f"{OUT}/privacy/pettydesk.html", "w").write(open(f"{T}/pettydesk-privacy.html").read())
